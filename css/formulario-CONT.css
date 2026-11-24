@@ -1,0 +1,15 @@
+.formulario .formulario-Title{
+    width: 312px;
+    height: 78px;
+    font-size: 32px;
+    text-align: center;
+    margin-top: 88px;
+}
+
+.formulario .formulario-text{
+  margin-top: 32px;
+  text-align: center;
+  line-height: 28px;
+  font-size: 16px;
+  font-weight: var(--text-weight);
+}
