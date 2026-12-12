@@ -86,11 +86,62 @@
       </div>
     </section>
 
-    <!-- DESTINATIONS -->
+    <!-- FORMULÁRIO -->
+    <section class="formulario1">
+      <h2 class="formulario-Title">Preencha o formulário:</h2>
+      <hr>
+      <p class="formulario-text">
+        Temos uma equipe sempre em prontidão para resolver suas dúvidas, problemas, trazer dicas e orientações objetivas para tornar sua experiência o mais prazerosa e tranquila possível. Preencha seus dados que vamos retornar seu contato conforme a urgência do seu chamado. Pode confiar!
+      </p>
+    </section>
+
     <section class="formulario">
-    <h2 class="formulario-Title">Preencha o formulário:</h2>
-    <hr>
-    <p class="formulario-text">Temos uma equipe sempre em prontidão para resolver suas dúvidas, problemas, trazer dicas e orientações objetivas para tornar sua experiência o mais prazerosa e tranquila possível. Preencha seus dados que vamos retornar seu contato conforme a urgência do seu chamado. Pode confiar!</p>
+      <form class="form" action="#" method="post">
+      
+       <input
+          id="name"
+          type="text"
+          name="userName"
+          placeholder="Seu nome"
+          aria-label="Seu nome"
+          required
+        >
+
+       <div class="linha-campos">
+          <input
+          id="userPhoneNumber"
+          type="tel"
+          name="userPhoneNumber"
+          pattern="[0-9]{11}"
+          placeholder="Telefone"
+          aria-label="Telefone"
+          title="Digite DDD + número, sem espaços ou símbolos (11 dígitos)"
+        >
+
+        <input
+          id="email"
+          type="email"
+          name="userEmail"
+          placeholder="Email"
+          aria-label="Email"
+          required
+        >
+       </div>
+
+        <input
+          id="subject"
+          type="text"
+          name="userSubject"
+          placeholder="Assunto"
+          aria-label="Assunto"
+          required
+        >
+
+        <label for="comment" class="assunto">Assunto</label>
+        <textarea name="userComment" id="comment" required></textarea>
+
+        <button type="submit" class="button-enviar">Enviar!</button>
+      </form>
     </section>
   </body>
 </html>
