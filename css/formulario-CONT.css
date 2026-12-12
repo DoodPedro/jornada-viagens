@@ -1,0 +1,169 @@
+.formulario {
+    padding: 0 20px 48px 20px;
+    margin-top: 56px;
+    margin-bottom: 0;
+}
+
+.formulario1{
+    margin-bottom: 0;
+}
+
+.formulario1 .formulario-Title {
+    width: 100%;
+    max-width: 312px;
+    height: auto;
+    font-size: 32px;
+    text-align: center;
+    margin: 88px auto 0 auto;
+}
+
+.formulario input::placeholder {
+    color: #8C8C8C;
+}
+
+.formulario1 .formulario-text{
+  margin-top: 32px;
+  text-align: center;
+  line-height: 28px;
+  font-size: 16px;
+  font-weight: var(--text-weight);
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.formulario input {
+    border: none;
+    border-bottom: 2px solid #ddd;
+    outline: none;
+    padding: 10px 0;
+    margin-bottom: 24px;
+}
+
+.formulario textarea:focus {
+    border-color: #B81515;
+    outline: none;
+}
+
+.formulario textarea {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    resize: none;
+    height: 80px;
+}
+
+.formulario .assunto {
+    display: block;
+    color: #8C8C8C;
+    width: auto;
+    height: auto;
+    font-size: 14px;
+    margin: 34px 0 8px 0;
+}
+
+.formulario .button-enviar {
+    display: block;
+    width: 100%;
+    margin-top: 24px;
+    padding: 14px;
+    background-color: #B81515;
+    color: #fff;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.formulario .button-enviar:hover {
+    background-color: #8f1010;
+}
+
+.formulario input:user-invalid,
+.formulario textarea:user-invalid {
+    border-color: #B81515;
+    color: #B81515;
+}
+
+.formulario input:user-invalid {
+    border-bottom: 2px solid #B81515;
+}
+
+.formulario input:user-invalid::placeholder {
+    color: #B81515;
+}
+
+@media screen and (min-width: 768px) {
+    .formulario1 .formulario-Title {
+        max-width: none;
+        font-size: 28px;
+        white-space: nowrap;
+    }
+
+    .formulario1 .formulario-text {
+        max-width: 560px;
+        margin: 32px auto 0 auto;
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .formulario {
+        padding: 0 40px 64px 40px;
+    }
+
+    .formulario .button-enviar {
+        width: 160px;
+        margin: 24px auto 0 auto;
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .formulario1 .formulario-Title {
+        font-size: 24px;
+        margin-top: 64px;
+    }
+
+    /* Texto mais largo (3 linhas) */
+    .formulario1 .formulario-text {
+        max-width: 880px;
+        font-size: 14px;
+        line-height: 24px;
+        margin: 32px auto 0 auto;
+    }
+
+    /* Formulário estreito e centralizado */
+    .formulario .form {
+        max-width: 520px;
+        margin: 40px auto 0 auto;
+    }
+
+    /* Telefone e Email lado a lado */
+    .formulario .linha-campos {
+        display: flex;
+        gap: 10px;
+    }
+
+    .formulario .linha-campos input {
+        flex: 1;
+        min-width: 0;
+    }
+
+    /* Botão pequeno e centralizado */
+    .formulario .button-enviar {
+        width: 160px;
+        margin: 24px auto 0 auto;
+        padding: 12px;
+        font-size: 14px;
+    }
+}
