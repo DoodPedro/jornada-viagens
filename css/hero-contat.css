@@ -1,0 +1,126 @@
+/* HERO PAISAGEM */
+.hero-paisagem {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.hero-paisagem .hero-paisagem-img {
+    display: block;
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* RODAPÉ */
+.rodape {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 32px 24px 40px 24px;
+}
+
+.rodape .rodape-logo img {
+    display: block;
+    margin: 0 auto 24px auto;
+    max-width: 140px;
+    height: auto;
+}
+
+.rodape .rodape-text {
+    font-size: 16px;
+    line-height: 28px;
+    margin: 0 0 12px 0;
+}
+
+.rodape .rodape-redes-title {
+    font-size: 16px;
+    margin: 32px 0 12px 0;
+}
+
+.rodape .rodape-redes {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.rodape .rodape-redes img {
+    display: block;
+    width: 24px;
+    height: 24px;
+}
+
+/* TABLET */
+@media screen and (min-width: 768px) {
+    .hero-paisagem .hero-paisagem-img {
+        height: 280px;
+    }
+
+    .rodape {
+        padding: 28px 40px 36px 40px;
+    }
+
+    /* logo centralizado */
+    .rodape .rodape-logo img {
+        margin: 0 auto 20px auto;
+        max-width: 120px;
+    }
+
+    /* textos alinhados à esquerda */
+    .rodape .rodape-text {
+        text-align: left;
+        font-size: 14px;
+        line-height: 24px;
+        margin: 0 0 8px 0;
+        text-align: center;
+    }
+
+    /* redes centralizadas */
+    .rodape .rodape-redes-title {
+        font-size: 14px;
+        margin: 24px 0 12px 0;
+    }
+}
+
+/* DESKTOP */
+@media screen and (min-width: 1024px) {
+    .hero-paisagem .hero-paisagem-img {
+        height: 340px;
+    }
+
+    /* duas colunas: textos à esquerda, redes à direita */
+    .rodape {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        column-gap: 40px;
+        align-items: start;
+        padding: 28px 68px 36px 68px;
+    }
+
+    .rodape .rodape-logo {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .rodape .rodape-logo img {
+        margin: 0 0 16px 0;
+    }
+
+    .rodape .rodape-text {
+        grid-column: 1;
+        text-align: left;
+    }
+
+    .rodape .rodape-redes-title {
+        grid-column: 2;
+        grid-row: 2;
+        margin: 0 0 12px 0;
+        text-align: center;
+    }
+
+    .rodape .rodape-redes {
+        grid-column: 2;
+        grid-row: 3;
+    }
+}
